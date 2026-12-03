@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,8 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>SHADOW LIVE | Free Fire Gaming</title>
-
-<meta name="description" content="Welcome to SHADOW LIVE! Enjoy Free Fire gameplay, rank push, headshots, challenges and gaming videos.">
+<meta name="description" content="Welcome to SHADOW LIVE! Free Fire gameplay, rank push, headshots and gaming videos.">
 
 <style>
 * {
@@ -18,7 +18,6 @@
 :root {
     --gold: #ffcc00;
     --black: #080808;
-    --dark: #151515;
 }
 
 html {
@@ -31,8 +30,6 @@ body {
     font-family: Arial, sans-serif;
     overflow-x: hidden;
 }
-
-/* NAVBAR */
 
 nav {
     display: flex;
@@ -56,7 +53,7 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 22px;
+    margin-left: 18px;
     font-size: 14px;
     transition: 0.3s;
 }
@@ -65,8 +62,6 @@ nav a:hover {
     color: var(--gold);
 }
 
-/* HERO SECTION */
-
 .hero {
     min-height: 85vh;
     display: flex;
@@ -74,15 +69,7 @@ nav a:hover {
     align-items: center;
     text-align: center;
     padding: 50px 20px;
-
-    background:
-        radial-gradient(
-            ellipse at center,
-            #332600 0%,
-            #111 45%,
-            #080808 100%
-        );
-
+    background: radial-gradient(ellipse at center, #332600 0%, #111 45%, #080808 100%);
     position: relative;
     overflow: hidden;
 }
@@ -110,11 +97,7 @@ nav a:hover {
     border-radius: 50%;
     border: 4px solid var(--gold);
     object-fit: cover;
-
-    box-shadow:
-        0 0 20px #ffcc0060,
-        0 0 50px #ffcc0030;
-
+    box-shadow: 0 0 20px #ffcc0060;
     animation: profileGlow 3s infinite alternate;
 }
 
@@ -122,32 +105,27 @@ nav a:hover {
     font-size: clamp(35px, 7vw, 70px);
     margin: 25px 0 10px;
     color: var(--gold);
-
     text-shadow: 0 0 20px #ffcc0060;
 }
 
 .hero p {
-    color: #cccccc;
+    color: #ccc;
     font-size: 18px;
     margin-bottom: 30px;
     letter-spacing: 2px;
 }
 
-/* BUTTONS */
-
 .button {
     display: inline-block;
     padding: 14px 28px;
-
     background: var(--gold);
     color: black;
-
     text-decoration: none;
     font-weight: bold;
-
+    border: none;
     border-radius: 5px;
     margin: 8px;
-
+    cursor: pointer;
     transition: 0.3s;
 }
 
@@ -162,8 +140,6 @@ nav a:hover {
     color: var(--gold);
 }
 
-/* SECTIONS */
-
 section {
     padding: 75px 8%;
     text-align: center;
@@ -175,20 +151,16 @@ section {
     margin-bottom: 35px;
 }
 
-/* ABOUT */
-
-.about {
+.about, .youtube {
     background: #101010;
 }
 
-.about p {
+.about > p {
     max-width: 700px;
     margin: auto;
-    color: #cccccc;
+    color: #ccc;
     line-height: 1.9;
 }
-
-/* STATS */
 
 .stats {
     display: flex;
@@ -204,7 +176,6 @@ section {
     padding: 25px;
     border-radius: 10px;
     min-width: 180px;
-
     transition: 0.3s;
 }
 
@@ -223,7 +194,29 @@ section {
     color: #aaa;
 }
 
-/* GAMEPLAY */
+.player-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 35px 20px;
+    background: linear-gradient(145deg, #1c1c1c, #101010);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0 0 25px #ffcc0020;
+}
+
+.player-card h3 {
+    color: var(--gold);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.uid {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 20px 0;
+    color: white;
+}
 
 .videos {
     background: #080808;
@@ -231,27 +224,21 @@ section {
 
 .video-grid {
     display: grid;
-
-    grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
 }
 
 .video-card {
     background: #171717;
     padding: 30px 20px;
-
     border: 1px solid #333;
     border-radius: 10px;
-
     transition: 0.3s;
 }
 
 .video-card:hover {
     border-color: var(--gold);
     transform: translateY(-5px);
-
     box-shadow: 0 0 20px #ffcc0010;
 }
 
@@ -266,53 +253,30 @@ section {
     line-height: 1.6;
 }
 
-/* YOUTUBE SECTION */
-
-.youtube {
-    background: #101010;
-}
-
 .youtube p {
     color: #ccc;
     margin-bottom: 25px;
 }
 
-/* MUSIC BUTTON */
-
 .music {
     position: fixed;
     bottom: 20px;
     right: 20px;
-
     z-index: 200;
-
     background: var(--gold);
     color: black;
-
     border: none;
     padding: 14px 20px;
-
     border-radius: 30px;
     font-weight: bold;
-
     cursor: pointer;
-    transition: 0.3s;
 }
-
-.music:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 20px #ffcc0060;
-}
-
-/* FOOTER */
 
 footer {
     text-align: center;
     padding: 30px;
-
     background: #101010;
     color: #888;
-
     border-top: 1px solid #292929;
     line-height: 2;
 }
@@ -321,53 +285,29 @@ footer span {
     color: var(--gold);
 }
 
-/* ANIMATIONS */
-
 @keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes glow {
-    from {
-        opacity: 0.3;
-        transform: scale(0.8);
-    }
-
-    to {
-        opacity: 0.8;
-        transform: scale(1.2);
-    }
+    from { opacity: 0.3; transform: scale(0.8); }
+    to { opacity: 0.8; transform: scale(1.2); }
 }
 
 @keyframes profileGlow {
-    from {
-        box-shadow: 0 0 15px #ffcc0040;
-    }
-
-    to {
-        box-shadow: 0 0 35px #ffcc0080;
-    }
+    from { box-shadow: 0 0 15px #ffcc0040; }
+    to { box-shadow: 0 0 35px #ffcc0080; }
 }
 
-/* MOBILE RESPONSIVE */
-
 @media (max-width: 600px) {
-
     nav {
         flex-direction: column;
         gap: 15px;
     }
 
     nav a {
-        margin: 0 8px;
+        margin: 0 5px;
     }
 
     .hero {
@@ -401,46 +341,31 @@ footer span {
 <!-- NAVIGATION -->
 
 <nav>
-
-    <div class="logo">
-        SHADOW LIVE
-    </div>
+    <div class="logo">SHADOW LIVE</div>
 
     <div>
         <a href="#home">Home</a>
         <a href="#about">About</a>
+        <a href="#player">Player UID</a>
         <a href="#videos">Videos</a>
         <a href="#youtube">YouTube</a>
     </div>
-
 </nav>
 
 <!-- HOME -->
 
 <div class="hero" id="home">
-
     <div class="hero-content">
 
-        <!-- PROFILE IMAGE -->
-
-        <img
-            class="profile"
-            src="profile.webp"
-            alt="SHADOW LIVE Profile"
-        >
+        <img class="profile" src="profile.webp" alt="SHADOW LIVE Profile">
 
         <h1>SHADOW LIVE</h1>
-
         <p>WELCOME TO MY GAMING WORLD</p>
 
-        <!-- YOUTUBE SUBSCRIBE -->
-
-        <a
-            class="button"
-            href="https://youtube.com/@shadow_live_j"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
+        <a class="button"
+           href="https://youtube.com/@shadow_live_j"
+           target="_blank"
+           rel="noopener noreferrer">
             SUBSCRIBE
         </a>
 
@@ -449,16 +374,13 @@ footer span {
         </a>
 
     </div>
-
 </div>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
 
-    <h2 class="section-title">
-        ABOUT ME
-    </h2>
+    <h2 class="section-title">ABOUT ME</h2>
 
     <p>
         Hey Gamers! Welcome to SHADOW LIVE.
@@ -475,28 +397,44 @@ footer span {
     <div class="stats">
 
         <div class="stat">
-
             <h3>FREE FIRE</h3>
-
             <p>My Favourite Game</p>
-
         </div>
 
         <div class="stat">
-
             <h3>SHADOW</h3>
-
             <p>Gaming Creator</p>
-
         </div>
 
         <div class="stat">
-
             <h3>BANGLADESH</h3>
-
             <p>My Country</p>
-
         </div>
+
+    </div>
+</section>
+
+<!-- PLAYER PROFILE -->
+
+<section id="player">
+
+    <h2 class="section-title">PLAYER PROFILE</h2>
+
+    <div class="player-card">
+
+        <h3>SHADOW LIVE</h3>
+
+        <p>FREE FIRE PLAYER</p>
+
+        <div class="uid">
+            UID: 1829346498
+        </div>
+
+        <button class="button" onclick="copyUID()">
+            COPY UID
+        </button>
+
+        <p id="copyMessage" style="margin-top:15px;color:#ffcc00;"></p>
 
     </div>
 
@@ -506,67 +444,44 @@ footer span {
 
 <section class="videos" id="videos">
 
-    <h2 class="section-title">
-        MY GAMEPLAY
-    </h2>
+    <h2 class="section-title">MY GAMEPLAY</h2>
 
     <div class="video-grid">
 
         <div class="video-card">
-
             <h3>FREE FIRE GAMEPLAY</h3>
+            <p>Watch my latest Free Fire gameplay videos.</p>
 
-            <p>
-                Watch my latest Free Fire gameplay videos.
-            </p>
-
-            <a
-                class="button"
-                href="https://youtube.com/@shadow_live_j"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a class="button"
+               href="https://youtube.com/@shadow_live_j"
+               target="_blank"
+               rel="noopener noreferrer">
                 WATCH NOW
             </a>
-
         </div>
 
         <div class="video-card">
-
             <h3>RANK PUSH</h3>
+            <p>Join my Grandmaster journey.</p>
 
-            <p>
-                Join my Grandmaster journey.
-            </p>
-
-            <a
-                class="button"
-                href="https://youtube.com/@shadow_live_j"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a class="button"
+               href="https://youtube.com/@shadow_live_j"
+               target="_blank"
+               rel="noopener noreferrer">
                 WATCH NOW
             </a>
-
         </div>
 
         <div class="video-card">
-
             <h3>SHORTS & MONTAGE</h3>
+            <p>Enjoy my best gaming moments.</p>
 
-            <p>
-                Enjoy my best gaming moments.
-            </p>
-
-            <a
-                class="button"
-                href="https://youtube.com/@shadow_live_j"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a class="button"
+               href="https://youtube.com/@shadow_live_j"
+               target="_blank"
+               rel="noopener noreferrer">
                 WATCH NOW
             </a>
-
         </div>
 
     </div>
@@ -577,20 +492,14 @@ footer span {
 
 <section class="youtube" id="youtube">
 
-    <h2 class="section-title">
-        JOIN SHADOW ARMY
-    </h2>
+    <h2 class="section-title">JOIN SHADOW ARMY</h2>
 
-    <p>
-        Subscribe to my YouTube channel for more gaming content!
-    </p>
+    <p>Subscribe to my YouTube channel for more gaming content!</p>
 
-    <a
-        class="button"
-        href="https://youtube.com/@shadow_live_j"
-        target="_blank"
-        rel="noopener noreferrer"
-    >
+    <a class="button"
+       href="https://youtube.com/@shadow_live_j"
+       target="_blank"
+       rel="noopener noreferrer">
         VISIT MY CHANNEL
     </a>
 
@@ -605,32 +514,23 @@ footer span {
         All Rights Reserved
     </p>
 
-    <p>
-        Made with ❤️ for Free Fire
-    </p>
+    <p>Made with ❤️ for Free Fire</p>
 
 </footer>
 
 <!-- MUSIC PLAYER -->
 
-<button
-    class="music"
-    onclick="toggleMusic()"
-    id="musicButton"
->
+<button class="music" onclick="toggleMusic()" id="musicButton">
     ▶ PLAY MUSIC
 </button>
 
 <audio id="backgroundMusic" loop>
-
     <source src="music.mp3" type="audio/mpeg">
-
 </audio>
 
 <script>
 
 const music = document.getElementById("backgroundMusic");
-
 const musicButton = document.getElementById("musicButton");
 
 function toggleMusic() {
@@ -638,23 +538,35 @@ function toggleMusic() {
     if (music.paused) {
 
         music.play().then(() => {
-
             musicButton.innerText = "❚❚ PAUSE MUSIC";
-
         }).catch(() => {
-
             alert("Please upload your music.mp3 file first.");
-
         });
 
     } else {
 
         music.pause();
-
         musicButton.innerText = "▶ PLAY MUSIC";
 
     }
+}
 
+function copyUID() {
+
+    const uid = "1829346498";
+    const message = document.getElementById("copyMessage");
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(uid).then(() => {
+            message.innerText = "UID COPIED SUCCESSFULLY!";
+        }).catch(() => {
+            message.innerText = "Please copy UID: " + uid;
+        });
+
+    } else {
+        message.innerText = "Your UID: " + uid;
+    }
 }
 
 </script>
